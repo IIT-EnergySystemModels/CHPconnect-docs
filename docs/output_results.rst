@@ -2,31 +2,26 @@
 Output results
 ==============
 
+The optimisation results are provided in csv files. These files contain the operating
+schedules, cost summary and grid connection capacity design results.
+They can be imported into spreadsheet software or processed using programming tools for further analysis.
+
 The csv files used for outputting the model results are briefly described as follows:
 
-File ``CHPconnect_Result_01_OperationSummary``
+1. ``CHPconnect_Result_01_OperationSummary``
 
-==========  ==========  ==========  =========  ===========================
-Identifier  Identifier  Identifier  Header     Description
-==========  ==========  ==========  =========  ===========================
-Period      Scenario    Load level  Generator  Commitment decision [p.u.]
-==========  ==========  ==========  =========  ===========================
+This file contains all hourly operational results with their respective units.
 
-File ``CHPconnect_Result_02_CostsSummary``
+2. ``CHPconnect_Result_02_CostsSummary``
 
-==========  ==========  ==========  =========  ===========================
-Identifier  Identifier  Identifier  Header     Description
-==========  ==========  ==========  =========  ===========================
-Period      Scenario    Load level  Generator  Commitment decision [p.u.]
-==========  ==========  ==========  =========  ===========================
+This file contains all cost (negative) and revenue (positive) results in [EUR].
 
-File ``CHPconnect_Result_03_ContractedPower``
+3. ``CHPconnect_Result_03_ContractedPower``
 
-==========  =============  ===========  ===========================
+==========  =============  ===========  ======================================
 Identifier  Identifier     Header       Description
-==========  =============  ===========  ===========================
+==========  =============  ===========  ======================================
 Period      Market period  ContractedP  Contracted power by market period [MW]
-==========  =============  ===========  ===========================
+==========  =============  ===========  ======================================
 
-Additionally, the model generates plots showing the piecewise linear approximation of the partial efficiency curve for
-each cogeneration unit modelled.
+4. Additionally, the model generates plots showing the piecewise linear approximation of the partial efficiency curve for each cogeneration unit considered.
